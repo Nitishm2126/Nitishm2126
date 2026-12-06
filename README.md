@@ -150,9 +150,16 @@
 ## 🏙️ My GitHub Contribution City
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Nitish's 3D GitHub Contribution City" />
-  <p><i>Every contribution builds something bigger.</i></p>
+  <img
+    src="./profile-3d-contrib/profile-green-animate.svg"
+    width="100%"
+    alt="Nitish M - 3D GitHub Contribution City"
+  />
 </div>
+
+<p align="center">
+  <i>Every contribution builds something bigger.</i>
+</p>
 
 <br/>
 
