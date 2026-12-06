@@ -147,6 +147,15 @@
 
 <br/>
 
+## 🏙️ My GitHub Contribution City
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Nitish's 3D GitHub Contribution City" />
+  <p><i>Every contribution builds something bigger.</i></p>
+</div>
+
+<br/>
+
 ## 🌱 Currently Learning
 
 <div align="center">
