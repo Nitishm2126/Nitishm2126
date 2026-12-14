@@ -96,31 +96,43 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>💰 Family Expense Tracker</h3>
-      <p>A family expense tracking application built with Flutter, integrated with Google Apps Script and Google Sheets.</p>
-      <p><b>Stack:</b> Flutter · Dart · Google Apps Script · Google Sheets</p>
-      <a href="https://github.com/Nitishm2126/family-expense-tracker"><img src="https://img.shields.io/badge/Repository-092C2B?style=flat-square&logo=github&logoColor=42D6BE" alt="Family Expense Tracker Repo" /></a>
+      <h3>🎓 CCE PGPA Portal</h3>
+      <p>A centralized academic achievement management platform developed for the Computer and Communication Engineering department. Enables students to manage and submit their academic achievements, certificates, and supporting evidence, with dedicated Mentor and HOD access for monitoring and management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-092C2B?style=flat-square&logo=nextdotjs&logoColor=F0FDF9" alt="Next.js" />
+        <img src="https://img.shields.io/badge/React-092C2B?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/FastAPI-092C2B?style=flat-square&logo=fastapi&logoColor=13B8A6" alt="Python FastAPI" />
+        <img src="https://img.shields.io/badge/PostgreSQL-092C2B?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Cloudflare-092C2B?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+        <img src="https://img.shields.io/badge/Google_Drive-092C2B?style=flat-square&logo=googledrive&logoColor=4285F4" alt="Google Drive" />
+      </p>
+      <a href="https://github.com/Nitishm2126/CCE-PGPA"><img src="https://img.shields.io/badge/Repository-092C2B?style=flat-square&logo=github&logoColor=42D6BE" alt="CCE PGPA Portal Repo" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🏠 Real Estate Flutter App</h3>
-      <p>A Flutter-based real estate CRM application for managing customers, leads and follow-ups.</p>
-      <p><b>Stack:</b> Flutter · Dart · Supabase</p>
-      <a href="https://github.com/Nitishm2126/real-estate-flutter-app"><img src="https://img.shields.io/badge/Repository-092C2B?style=flat-square&logo=github&logoColor=42D6BE" alt="Real Estate Flutter App Repo" /></a>
+      <h3>🏠 Real Estate Flutter Application</h3>
+      <p>A Flutter-based real estate CRM application designed to manage property information, customer enquiries, leads, and follow-ups through a streamlined mobile experience.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-092C2B?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Dart-092C2B?style=flat-square&logo=dart&logoColor=0175C2" alt="Dart" />
+        <img src="https://img.shields.io/badge/Supabase-092C2B?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+      </p>
+      <a href="https://github.com/Nitishm2126/real-estate-flutter-app"><img src="https://img.shields.io/badge/Repository-092C2B?style=flat-square&logo=github&logoColor=42D6BE" alt="Real Estate Flutter Application Repo" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎪 AM Elite Events</h3>
-      <p>A website project for an event management company.</p>
-      <p><b>Stack:</b> HTML · CSS</p>
-      <a href="https://github.com/Nitishm2126/AM-ELITE-EVENTS"><img src="https://img.shields.io/badge/Repository-092C2B?style=flat-square&logo=github&logoColor=42D6BE" alt="AM Elite Events Repo" /></a>
+      <h3>📡 FineLynk</h3>
+      <p>An intelligent emergency communication and alert management solution designed to improve emergency response through connected hardware, real-time status monitoring, and mobile application integration.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-092C2B?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Dart-092C2B?style=flat-square&logo=dart&logoColor=0175C2" alt="Dart" />
+        <img src="https://img.shields.io/badge/ESP32-092C2B?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32" />
+        <img src="https://img.shields.io/badge/REST_API-092C2B?style=flat-square&logo=swagger&logoColor=42D6BE" alt="REST API" />
+        <img src="https://img.shields.io/badge/IoT-092C2B?style=flat-square" alt="IoT" />
+      </p>
+      <img src="https://img.shields.io/badge/Private_Project-102B2A?style=flat-square&logo=github&logoColor=A7C8C0" alt="FineLynk Private Project" />
     </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Madras City Properties</h3>
-      <p>A website project containing information about available properties and sites in and around Chennai.</p>
-      <p><b>Stack:</b> HTML · CSS</p>
-      <a href="https://github.com/Nitishm2126/madras-city-properties-avadi"><img src="https://img.shields.io/badge/Repository-092C2B?style=flat-square&logo=github&logoColor=42D6BE" alt="Madras City Properties Repo" /></a>
-    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
