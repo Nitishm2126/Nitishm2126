@@ -142,18 +142,29 @@
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=Nitishm2126&show_icons=true&theme=dark&hide_border=true&bg_color=092C2B&title_color=42D6BE&icon_color=13B8A6&text_color=F0FDF9" width="48%" alt="GitHub Stats" />
-<img src="https://streak-stats-denvercoder1.vercel.app/?user=Nitishm2126&theme=dark&hide_border=true&background=092C2B&ring=13B8A6&fire=42D6BE&currStreakLabel=42D6BE&sideLabels=A7C8C0&currStreakNum=F0FDF9&sideNums=F0FDF9&dates=A7C8C0" width="48%" alt="GitHub Streak" />
+### 📊 Contribution Overview
+<img src="https://ghchart.rshah.org/13B8A6/Nitishm2126" width="100%" alt="Nitish M - GitHub Daily Contribution Heatmap" />
 
 <br/>
 <br/>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nitishm2126&layout=compact&theme=dark&hide_border=true&bg_color=092C2B&title_color=42D6BE&text_color=F0FDF9" width="48%" alt="Top Languages" />
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <b>📈 GitHub Statistics</b><br/><br/>
+      <img src="https://github-stats-extended.vercel.app/api?username=Nitishm2126&show_icons=true&include_all_commits=true&hide_border=false&bg_color=092C2B&border_color=1D5149&border_radius=12&title_color=42D6BE&icon_color=13B8A6&text_color=F0FDF9" width="100%" alt="Nitish M - GitHub Statistics" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <b>🔥 Contribution Streak</b><br/><br/>
+      <img src="https://streak-stats-denvercoder1.vercel.app/?user=Nitishm2126&hide_border=false&background=092C2B&border=1D5149&border_radius=12&ring=13B8A6&fire=42D6BE&currStreakLabel=42D6BE&sideLabels=A7C8C0&currStreakNum=F0FDF9&sideNums=F0FDF9&dates=A7C8C0" width="100%" alt="Nitish M - GitHub Contribution Streak" />
+    </td>
+  </tr>
+</table>
 
 <br/>
-<br/>
 
-<img src="https://github-activity-graph.vercel.app/graph?username=Nitishm2126&theme=react-dark&bg_color=092C2B&hide_border=true&color=42D6BE&line=13B8A6&point=F0FDF9&area=true&area_color=13B8A6" width="98%" alt="Contribution Graph" />
+### 🧠 Language Analytics
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nitishm2126&layout=compact&langs_count=8&hide_border=false&bg_color=092C2B&border_color=1D5149&border_radius=12&title_color=42D6BE&text_color=F0FDF9" width="55%" alt="Nitish M - Most Used Languages" />
 
 </div>
 
